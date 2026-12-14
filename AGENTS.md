@@ -6,6 +6,12 @@
 
 在独立目录 `blog-<主题>/` 下生成：
 
+> 项目内已有可复用资源（由 `install.sh` 安装）：
+> - `blog-kit-assets/templates/article.html` — HTML 模板（含复制按钮），可直接填充使用
+> - `blog-kit-assets/scripts/svg-to-png.js` — SVG → PNG 转换脚本
+>
+> 未安装时，模板和脚本可参考本仓库的 `templates/`、`scripts/`。
+
 1. **`<主题>.md` — Markdown 正文**
    - 结构完整、可直接发布：标题、导语、分节小标题、代码块、表格、引用、总结。
    - 中文写作，术语保留英文原文。

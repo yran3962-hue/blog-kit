@@ -21,7 +21,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/<你的用户名>/blog-kit.git
+git clone https://github.com/yran3962-hue/blog-kit.git
 
 # 2. 进入你的项目，运行安装脚本
 cd your-project
@@ -79,7 +79,7 @@ blog-kit/
 它会自动按规范产出 4 样东西（放在 `blog-<主题>/` 目录）：
 
 1. Markdown 正文
-2. 带复制按钮的 `index.html`（可基于 `templates/article.html` 填充）
+2. 带复制按钮的 `index.html`（可基于 `blog-kit-assets/templates/article.html` 填充）
 3. SVG 配图 + PNG
 4. CSDN 发布版 Markdown
 

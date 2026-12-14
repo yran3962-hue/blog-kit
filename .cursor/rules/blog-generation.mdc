@@ -15,6 +15,8 @@ alwaysApply: true
 3. `images/` — 自包含 SVG 配图（颜色写死）+ 2 倍分辨率 PNG（1360px 宽，用 Node sharp 转换）。
 4. `<主题>-publish.md` — CSDN/博客园发布版 Markdown，图片位置用 `【此处插入配图X：xxx.png】` 占位。
 
+可复用资源：`blog-kit-assets/templates/article.html`（HTML 模板，含复制按钮）、`blog-kit-assets/scripts/svg-to-png.js`（转换脚本），由安装脚本放进项目根目录。
+
 ## HTML 顶部必须有「复制文章内容（带格式）」按钮
 
 用户实际发布方式：从渲染网页复制富文本 → 粘到 CSDN/博客园**可视化编辑器**，格式才保留。按钮逻辑：
