@@ -1,5 +1,9 @@
 # 博客生成工具包
 
+[English](./README.en.md)
+
+![blog-kit 预览](images/preview.png)
+
 把「生成博客文档」的固定格式写成规则文件，让 Cursor、Claude Code、GitHub Copilot 等 AI 工具都能按同一套规范产出可发布的博客。源于实际踩坑总结，发布平台为 CSDN / 博客园。
 
 ## 这是什么
@@ -41,8 +45,11 @@ blog-kit/
 │   └── article.html                 # 带「复制文章内容」按钮的 HTML 模板
 ├── scripts/
 │   └── svg-to-png.js                # SVG → 2 倍 PNG 转换脚本
+├── images/
+│   └── preview.png                  # 仓库预览图
 ├── LICENSE                          # MIT 许可证
-└── README.md                        # 你正在看的这份
+├── README.md                        # 中文说明（你正在看的这份）
+└── README.en.md                     # English README
 ```
 
 ## 在各工具里启用

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 1200 480" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1200" height="480" rx="16" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="480" rx="16" fill="none" stroke="#d8dee4" stroke-width="1"/>
+
+  <text x="60" y="66" fill="#1f2328" font-size="30" font-weight="700">blog-kit</text>
+  <text x="60" y="100" fill="#57606a" font-size="16">把「生成博客文档」的固定格式写成规则文件，让任意 AI 工具按同一套规范产出</text>
+
+  <text x="60" y="160" fill="#0969da" font-size="13" font-weight="600" letter-spacing="1">工作流</text>
+  <rect x="60" y="176" width="230" height="70" rx="10" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+  <text x="76" y="206" fill="#1f2328" font-size="14" font-weight="600">① 装一次规则</text>
+  <text x="76" y="228" fill="#57606a" font-size="13">bash install.sh</text>
+
+  <rect x="335" y="176" width="230" height="70" rx="10" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+  <text x="351" y="206" fill="#1f2328" font-size="14" font-weight="600">② 对 AI 说一句话</text>
+  <text x="351" y="228" fill="#57606a" font-size="13">"把 XXX 总结成博客文档"</text>
+
+  <rect x="610" y="176" width="230" height="70" rx="10" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+  <text x="626" y="206" fill="#1f2328" font-size="14" font-weight="600">③ 自动产出四件套</text>
+  <text x="626" y="228" fill="#57606a" font-size="13">md / html / 配图 / 发布版</text>
+
+  <rect x="885" y="176" width="255" height="70" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+  <text x="901" y="206" fill="#0550ae" font-size="14" font-weight="600">④ 粘贴到博客平台</text>
+  <text x="901" y="228" fill="#0550ae" font-size="13">点按钮复制富文本 → 粘可视化区</text>
+
+  <line x1="298" y1="211" x2="329" y2="211" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="573" y1="211" x2="604" y2="211" stroke="#8c959f" stroke-width="1.5"/>
+  <line x1="848" y1="211" x2="879" y2="211" stroke="#8c959f" stroke-width="1.5"/>
+
+  <text x="60" y="316" fill="#0969da" font-size="13" font-weight="600" letter-spacing="1">产出物</text>
+  <rect x="60" y="332" width="250" height="90" rx="10" fill="#ffffff" stroke="#eaeef2" stroke-width="1"/>
+  <text x="76" y="362" fill="#1f2328" font-size="14" font-weight="600">Markdown 正文</text>
+  <text x="76" y="384" fill="#57606a" font-size="13">结构完整，可直接发布</text>
+  <rect x="76" y="396" width="160" height="8" rx="4" fill="#ddf4ff"/>
+
+  <rect x="330" y="332" width="250" height="90" rx="10" fill="#ffffff" stroke="#eaeef2" stroke-width="1"/>
+  <text x="346" y="362" fill="#1f2328" font-size="14" font-weight="600">HTML + 复制按钮</text>
+  <text x="346" y="384" fill="#57606a" font-size="13">一键复制带格式内容</text>
+  <rect x="346" y="396" width="160" height="8" rx="4" fill="#ddf4ff"/>
+
+  <rect x="600" y="332" width="250" height="90" rx="10" fill="#ffffff" stroke="#eaeef2" stroke-width="1"/>
+  <text x="616" y="362" fill="#1f2328" font-size="14" font-weight="600">SVG + PNG 配图</text>
+  <text x="616" y="384" fill="#57606a" font-size="13">自包含样式，高清导出</text>
+  <rect x="616" y="396" width="160" height="8" rx="4" fill="#ddf4ff"/>
+
+  <rect x="870" y="332" width="270" height="90" rx="10" fill="#ffffff" stroke="#eaeef2" stroke-width="1"/>
+  <text x="886" y="362" fill="#1f2328" font-size="14" font-weight="600">CSDN / 博客园发布版</text>
+  <text x="886" y="384" fill="#57606a" font-size="13">图片占位标注，传图即发</text>
+  <rect x="886" y="396" width="180" height="8" rx="4" fill="#ddf4ff"/>
+
+  <text x="60" y="458" fill="#8c959f" font-size="12">for Cursor · Claude Code · GitHub Copilot · and more</text>
+</svg>
